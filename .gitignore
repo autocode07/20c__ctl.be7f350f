@@ -1,0 +1,14 @@
+*.py[cod]
+*.egg
+*.egg-info
+*.swp
+*.swo
+.cache/
+.coverage
+.pytest_cache/
+.tox
+cfg/
+coverage.xml
+dist/
+build/
+site/
